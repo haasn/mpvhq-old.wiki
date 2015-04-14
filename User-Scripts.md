@@ -49,3 +49,5 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 ## GLSL shaders
 
 * **[deband](https://github.com/haasn/gentoo-conf/blob/master/home/nand/.mpv/shaders/deband.glsl)** (source-shader) - Debanding shader very similar to [flash3kyuu_deband](https://github.com/SAPikachu/flash3kyuu_deband).
+
+* **[banana](https://github.com/haasn/gentoo-conf/blob/master/home/nand/.mpv/shaders/deband.glsl)** (post-shaders) - Banana filter. (Also doubles as a grayscale filter if you modify it slightly)
